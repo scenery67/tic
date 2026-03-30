@@ -1,0 +1,33 @@
+﻿:root {
+  font-family: 'Segoe UI', 'Pretendard', sans-serif;
+  color: #132238;
+  background:
+    radial-gradient(circle at top left, rgba(243, 184, 76, 0.35), transparent 30%),
+    linear-gradient(135deg, #f4efe6 0%, #d8e6f3 52%, #f2f5f9 100%);
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+#root {
+  min-height: 100vh;
+}
